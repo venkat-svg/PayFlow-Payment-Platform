@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "PayFlow", "PayFlow", "{4CB9181E-4095-0149-7EAE-E4A2DF4E71BE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend", "backend", "{13CF99DE-5862-2F41-E527-0C6B85B8EA3A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PayFlow.Api", "PayFlow\backend\PayFlow.Api\PayFlow.Api.csproj", "{2AD663DD-0DEE-C493-8E6A-6460FCFCA759}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2AD663DD-0DEE-C493-8E6A-6460FCFCA759}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2AD663DD-0DEE-C493-8E6A-6460FCFCA759}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2AD663DD-0DEE-C493-8E6A-6460FCFCA759}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2AD663DD-0DEE-C493-8E6A-6460FCFCA759}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{13CF99DE-5862-2F41-E527-0C6B85B8EA3A} = {4CB9181E-4095-0149-7EAE-E4A2DF4E71BE}
+		{2AD663DD-0DEE-C493-8E6A-6460FCFCA759} = {13CF99DE-5862-2F41-E527-0C6B85B8EA3A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {56CED572-7D90-4FFA-8843-C0A3269E7CE2}
+	EndGlobalSection
+EndGlobal

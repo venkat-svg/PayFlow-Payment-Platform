@@ -1,0 +1,17 @@
+# General
+.DS_Store
+*.user
+*.suo
+*.cache
+*.log
+.env
+.vscode/
+.idea/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# .NET
+**/bin/
+**/obj/
